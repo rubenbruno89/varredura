@@ -70,7 +70,7 @@ Dependências de front-end: [MapLibre GL JS](https://maplibre.org/) 5.24.2, via 
 
 1. Envie `index.html` e `README.md` para um repositório no GitHub.
 2. Em **Settings → Pages**, escolha **Deploy from a branch**, a branch `main` e a pasta `/ (root)`.
-3. Salve e aguarde alguns minutos. O site fica em `https://<usuario>.github.io/<repositorio>/`.
+3. Salve e aguarde alguns minutos. O site fica em `https://rubenbruno89.github.io/varredura/`.
 
 O GitHub Pages serve tudo por HTTPS, o que é necessário para o botão de localização funcionar.
 
